@@ -1,0 +1,22 @@
+{
+  "name": "telecom-shop",
+  "version": "1.0.0",
+  "description": "Telecom Shop EJS demo",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "db:init": "mysql -u root -p < db.sql",
+    "db:seed": "mysql -u root -p < db.sql"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.4",
+    "ejs": "^3.1.10",
+    "express": "^4.22.1",
+    "express-ejs-layouts": "^2.5.1",
+    "mysql2": "^3.16.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

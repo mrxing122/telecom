@@ -1,0 +1,8 @@
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #f4f7fa; }
+nav { margin: 24px 0; text-align: right; }
+nav a { margin-left: 16px; color: #338cf0; text-decoration: none; font-weight: 500; }
+nav a:hover { text-decoration: underline; }
+.container { max-width: 900px; margin: auto; background: #fff; padding: 30px; border-radius: 16px; box-shadow: 0 2px 12px #0002; }
+.product-list { display: flex; flex-wrap: wrap; gap: 32px; justify-content: center; }
+.product-card { border: 2px solid #e3e9ef; border-radius: 12px; padding: 20px; width: 200px; background: #fff; box-shadow: 0 1px 6px #0001; text-align: center; }
+.product-card img { max-width: 120px; max-height: 80px; }
